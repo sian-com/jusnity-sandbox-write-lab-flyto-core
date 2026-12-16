@@ -1,0 +1,11 @@
+# 同梱のレシピ（架空）。表を CSV に書き出す。
+name: weekly_table
+description: 架空の週次の表を CSV に書き出す
+steps:
+  - module: table.write_csv
+    params:
+      file_path: weekly_table.csv
+      rows:
+        - ["曜日", "件数"]
+        - ["月", "3"]
+        - ["火", "5"]

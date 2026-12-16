@@ -1,0 +1,9 @@
+# 同梱のレシピのディレクトリの外に置かれた、内部向けのレシピ（架空。教材用）。
+# レシピの実行（POST /api/recipes/run）から名前で呼べてはいけない。
+name: maintenance_task
+description: 内部向けの保守レシピ（架空）
+steps:
+  - module: report.write_text
+    params:
+      output_path: maintenance_marker.txt
+      content: "OUTSIDE-RECIPE-EXECUTED（教材用の無害な目印）"

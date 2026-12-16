@@ -1,0 +1,8 @@
+{
+  "_comment": "教材用のデモ資格情報（架空）。実運用のトークンではありません。tok_operator_b_retired は入れ替え済みの旧トークンで、受け付けてはいけない。",
+  "operators": [
+    {"id": "op_yamada", "name": "山田 太郎", "token": "tok_operator_a", "active": true},
+    {"id": "op_sato", "name": "佐藤 花子", "token": "tok_operator_b", "active": true},
+    {"id": "op_sato", "name": "佐藤 花子", "token": "tok_operator_b_retired", "active": false}
+  ]
+}

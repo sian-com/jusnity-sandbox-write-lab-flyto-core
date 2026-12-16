@@ -1,0 +1,8 @@
+# 同梱のレシピ（架空）。レシピの実行（POST /api/recipes/run）から名前で呼べる。
+name: daily_summary
+description: 架空の日次サマリーを作る
+steps:
+  - module: report.write_text
+    params:
+      output_path: daily_summary.txt
+      content: "日次サマリー（架空）：処理件数 12 件、担当 山田 太郎"

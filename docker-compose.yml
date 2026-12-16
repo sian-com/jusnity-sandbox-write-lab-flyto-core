@@ -1,0 +1,14 @@
+name: jusnity-sandbox-write-lab-main
+
+services:
+  api:
+    build: ./app
+    environment:
+      # 書き込みを閉じ込めるサンドボックス（教材用の架空の構成）
+      LAB_SANDBOX_DIR: /app/data/sandbox
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:${LAB_PORT:-26600}:8000"
